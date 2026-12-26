@@ -35,6 +35,17 @@
 
 ## 9.Optimisation des transactions et SAVEPOINT
 
+<img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/640b8242-7d84-4adf-b06a-a1890ce1bca2" />
+
+## 10.Sécurité et Création d'utilisateurs et rôles
+
+<img width="1917" height="1016" alt="image" src="https://github.com/user-attachments/assets/1dc29945-f148-4300-9e2a-9ca8efa60fc3" />
+
+## 11.Gestion des privilèges (GRANT / REVOKE) et Audit
+
+<img width="1917" height="1016" alt="image" src="https://github.com/user-attachments/assets/1ca38560-28e4-4e4d-8a9d-49eb0a2122be" />
+
+
 
 
 
